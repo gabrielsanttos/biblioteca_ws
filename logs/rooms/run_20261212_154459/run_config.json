@@ -1,0 +1,20 @@
+{
+ "num_salas": 3,
+ "seed": -1,
+ "eval_mode": false,
+ "eval_episodes": 0,
+ "phase": 1,
+ "phase_progress": 1.0,
+ "randomization_strength": -1.0,
+ "gap_width": -1.0,
+ "door_width": -1.0,
+ "max_obstacles": 3,
+ "room_size_min": 7.0,
+ "room_size_max": 9.0,
+ "goal_tolerance": 0.5,
+ "max_episode_time": 180.0,
+ "terminate_on_collision": true,
+ "collision_margin": 0.02,
+ "d_des": 0.9,
+ "d_safe": 0.65
+}

@@ -1,0 +1,6 @@
+Metadata-Version: 2.1
+Name: p3at-rooms-sim
+Version: 0.1.0
+Summary: Salas encadeadas procedurais com dois P3AT no Gazebo Harmonic
+Maintainer: gabriel
+License: MIT

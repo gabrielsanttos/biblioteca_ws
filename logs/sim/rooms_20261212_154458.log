@@ -1,0 +1,75 @@
+[INFO] [launch]: All log files can be found below /home/gabriel/.ros/log/2026-12-12-15-44-59-042754-nitrov15-16391
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [16462]
+[INFO] [create-2]: process started with pid [16463]
+[INFO] [static_transform_publisher-3]: process started with pid [16464]
+[INFO] [create-4]: process started with pid [16465]
+[INFO] [static_transform_publisher-5]: process started with pid [16467]
+[INFO] [parameter_bridge-6]: process started with pid [16468]
+[INFO] [episode_manager-7]: process started with pid [16469]
+[static_transform_publisher-3] [INFO] [1797104699.505687927] [leader_lidar_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.180000', '0.000000', '0.200000')
+[static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-3] from 'leader/base_link' to 'leader/lidar_link'
+[static_transform_publisher-5] [INFO] [1797104699.505688028] [follower_lidar_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.180000', '0.000000', '0.200000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'follower/base_link' to 'follower/lidar_link'
+[episode_manager-7] [INFO] [1797104699.835942618] [episode_manager]: aguardando /leader/odom e /follower/odom (robôs no Gazebo)...
+[create-4] [INFO] [1797104700.142883035] [ros_gz_sim]: Entity creation successful.
+[create-2] [INFO] [1797104700.243638622] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-4]: process has finished cleanly [pid 16465]
+[INFO] [create-2]: process has finished cleanly [pid 16463]
+[parameter_bridge-6] [INFO] [1797104700.504885169] [rooms_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.569609789] [rooms_bridge]: Creating ROS->GZ Bridge: [/leader/cmd_vel (geometry_msgs/msg/Twist) -> leader/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.572694562] [rooms_bridge]: Creating GZ->ROS Bridge: [leader/odom (gz.msgs.Odometry) -> /leader/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.575487786] [rooms_bridge]: Creating GZ->ROS Bridge: [leader/wheel_odom (gz.msgs.Odometry) -> /leader/wheel_odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.576026633] [rooms_bridge]: Creating GZ->ROS Bridge: [leader/scan (gz.msgs.LaserScan) -> /leader/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.579089987] [rooms_bridge]: Creating GZ->ROS Bridge: [leader/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.581142439] [rooms_bridge]: Creating GZ->ROS Bridge: [leader/joint_states (gz.msgs.Model) -> /leader/joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.581614825] [rooms_bridge]: Creating ROS->GZ Bridge: [/follower/cmd_vel (geometry_msgs/msg/Twist) -> follower/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.582025069] [rooms_bridge]: Creating GZ->ROS Bridge: [follower/odom (gz.msgs.Odometry) -> /follower/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.582402533] [rooms_bridge]: Creating GZ->ROS Bridge: [follower/wheel_odom (gz.msgs.Odometry) -> /follower/wheel_odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.582735296] [rooms_bridge]: Creating GZ->ROS Bridge: [follower/scan (gz.msgs.LaserScan) -> /follower/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.583060626] [rooms_bridge]: Creating GZ->ROS Bridge: [follower/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797104700.584578709] [rooms_bridge]: Creating GZ->ROS Bridge: [follower/joint_states (gz.msgs.Model) -> /follower/joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="follower"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:/tmp/p3at_rooms_sim/follower.sdf:L36]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="leader"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:/tmp/p3at_rooms_sim/leader.sdf:L36]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] libEGL warning: pci id for fd 96: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 97: 10de:28a1, driver (null)
+[gazebo-1] pci id for fd 98: 10de:28a1, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 96: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 97: 10de:28a1, driver (null)
+[gazebo-1] pci id for fd 98: 10de:28a1, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 96: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] libEGL warning: pci id for fd 64: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 65: 10de:28a1, driver (null)
+[gazebo-1] pci id for fd 66: 10de:28a1, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 64: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 65: 10de:28a1, driver (null)
+[gazebo-1] pci id for fd 66: 10de:28a1, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 64: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="follower"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:<data-string>:L106]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="leader"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:<data-string>:L106]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[episode_manager-7] [INFO] [1797104706.306432451] [episode_manager]: logs em /home/gabriel/biblioteca_ws/logs/rooms/run_20261212_154459
+[parameter_bridge-6] [INFO] [1797104706.306720083] [rooms_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[episode_manager-7] [INFO] [1797104708.519684003] [episode_manager]: episódio 1: seed=2099987659 salas=3 fase=1 força=0.00 vão=3.00 porta=2.00 obstáculos=0
+[episode_manager-7] [INFO] [1797104888.607335955] [episode_manager]: fim do episódio 1: timeout | t=180.0s sala=1/3 colisões=0 dist_final=17.65 m | acumulado: sucesso=0.0% colisão=0.0% (1 ep.)
+[episode_manager-7] [INFO] [1797104892.272981952] [episode_manager]: episódio 2: seed=1989946529 salas=3 fase=1 força=0.00 vão=3.00 porta=2.00 obstáculos=0
+[episode_manager-7] [INFO] [1797104895.509015643] [episode_manager]: fim do episódio 2: collision | t=3.2s sala=1/3 colisões=1 dist_final=23.97 m | acumulado: sucesso=0.0% colisão=50.0% (2 ep.)
+[episode_manager-7] [INFO] [1797104899.280269450] [episode_manager]: episódio 3: seed=1213525965 salas=3 fase=1 força=0.00 vão=3.00 porta=2.00 obstáculos=0
+[episode_manager-7] [INFO] [1797105069.877203951] [episode_manager]: fim do episódio 3: reset | t=170.5s sala=2/3 colisões=0 dist_final=15.39 m | acumulado: sucesso=0.0% colisão=33.3% (3 ep.)
+[episode_manager-7] [INFO] [1797105072.425844883] [episode_manager]: episódio 4: seed=1288252693 salas=3 fase=1 força=0.00 vão=3.00 porta=2.00 obstáculos=0
+[episode_manager-7] [INFO] [1797105077.708039160] [episode_manager]: fim do episódio 4: collision | t=5.2s sala=1/3 colisões=1 dist_final=23.97 m | acumulado: sucesso=0.0% colisão=50.0% (4 ep.)
+[episode_manager-7] [INFO] [1797105081.429914020] [episode_manager]: episódio 5: seed=1910894576 salas=3 fase=1 força=0.00 vão=3.00 porta=2.00 obstáculos=0
+[episode_manager-7] [INFO] [1797105111.222456246] [episode_manager]: fim do episódio 5: collision | t=29.5s sala=1/3 colisões=1 dist_final=18.41 m | acumulado: sucesso=0.0% colisão=60.0% (5 ep.)

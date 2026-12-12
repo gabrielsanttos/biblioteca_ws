@@ -1,0 +1,7 @@
+[console_scripts]
+episode_manager = p3at_rooms_sim.episode_manager:main
+follower_pd = p3at_rooms_sim.follower_pd:main
+p3at_sdf = p3at_rooms_sim.robot_sdf:main
+preview_rooms = p3at_rooms_sim.preview:main
+send_cmd = p3at_rooms_sim.send_cmd:main
+teleop = p3at_rooms_sim.teleop_terminal:main

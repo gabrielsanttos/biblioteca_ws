@@ -1,0 +1,32 @@
+# Parâmetros do episode_manager. Argumentos do launch (num_salas:=..., seed:=...) sobrescrevem estes.
+# Valores marcados [artigo] vêm do "Hybrid Reinforcement Learning ... Geometric Curriculum Learning".
+episode_manager:
+  ros__parameters:
+    world_name: rooms_world
+    # ---------------- circuito
+    num_salas: 3
+    seed: -1                     # -1 aleatória; >=0 sequência de mapas reproduzível
+    eval_mode: false             # true: episódio i usa a seed (seed + i) -> mesmos mapas para todos os modelos
+    eval_episodes: 0             # 0 = sem limite (no artigo: 500 por configuração)
+    phase: 3                     # [artigo] currículo: 1 fixo (vão 3.0/porta 2.0), 2 interpolado, 3 DR total (2.0/1.0)
+    phase_progress: 1.0          # posição na fase 2 (0..1)
+    randomization_strength: -1.0 # >=0 sobrescreve a força da fase
+    gap_width: -1.0              # >0 sobrescreve o vão [m]
+    door_width: -1.0             # >0 sobrescreve a porta [m]
+    max_obstacles: 3             # extensão: obstáculos/paredes internas por sala (escala com a força)
+    room_size_min: 7.0           # extensão: sala nominal 8 x 8 m [artigo], variando em [min, max]
+    room_size_max: 9.0
+    # ---------------- métricas
+    goal_tolerance: 0.5          # [m] líder a esta distância do objetivo final = sucesso
+    max_episode_time: 180.0      # [s] tempo simulado
+    terminate_on_collision: true
+    collision_margin: 0.02       # [m] folga da pegada 0.508 x 0.497 m do P3AT
+    d_des: 0.90                  # [artigo] distância de formação
+    d_safe: 0.65                 # [artigo] distância de segurança do seguidor
+    # ---------------- execução
+    auto_reset: true
+    reset_delay: 1.0             # [s] espera entre episódios
+    pause_during_reset: true
+    record_rate: 10.0            # [Hz] amostragem de métricas/trajetória
+    log_dir: ~/biblioteca_ws/logs/rooms
+    run_name: ""

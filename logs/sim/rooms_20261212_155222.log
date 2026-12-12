@@ -1,0 +1,79 @@
+[INFO] [launch]: All log files can be found below /home/gabriel/.ros/log/2026-12-12-15-52-22-480896-nitrov15-20966
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [21036]
+[INFO] [create-2]: process started with pid [21037]
+[INFO] [static_transform_publisher-3]: process started with pid [21038]
+[INFO] [create-4]: process started with pid [21039]
+[INFO] [static_transform_publisher-5]: process started with pid [21041]
+[INFO] [parameter_bridge-6]: process started with pid [21042]
+[INFO] [episode_manager-7]: process started with pid [21043]
+[static_transform_publisher-5] [INFO] [1797105142.858366479] [follower_lidar_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.180000', '0.000000', '0.200000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'follower/base_link' to 'follower/lidar_link'
+[static_transform_publisher-3] [INFO] [1797105142.858366620] [leader_lidar_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.180000', '0.000000', '0.200000')
+[static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-3] from 'leader/base_link' to 'leader/lidar_link'
+[episode_manager-7] [INFO] [1797105143.208178901] [episode_manager]: aguardando /leader/odom e /follower/odom (robôs no Gazebo)...
+[create-4] [INFO] [1797105143.471098001] [ros_gz_sim]: Entity creation successful.
+[create-2] [INFO] [1797105143.571235133] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-4]: process has finished cleanly [pid 21039]
+[INFO] [create-2]: process has finished cleanly [pid 21037]
+[parameter_bridge-6] [INFO] [1797105143.893652494] [rooms_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.898146455] [rooms_bridge]: Creating ROS->GZ Bridge: [/leader/cmd_vel (geometry_msgs/msg/Twist) -> leader/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.900932729] [rooms_bridge]: Creating GZ->ROS Bridge: [leader/odom (gz.msgs.Odometry) -> /leader/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.903303761] [rooms_bridge]: Creating GZ->ROS Bridge: [leader/wheel_odom (gz.msgs.Odometry) -> /leader/wheel_odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.903715286] [rooms_bridge]: Creating GZ->ROS Bridge: [leader/scan (gz.msgs.LaserScan) -> /leader/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.906633095] [rooms_bridge]: Creating GZ->ROS Bridge: [leader/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.908494919] [rooms_bridge]: Creating GZ->ROS Bridge: [leader/joint_states (gz.msgs.Model) -> /leader/joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.909019866] [rooms_bridge]: Creating ROS->GZ Bridge: [/follower/cmd_vel (geometry_msgs/msg/Twist) -> follower/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.909427074] [rooms_bridge]: Creating GZ->ROS Bridge: [follower/odom (gz.msgs.Odometry) -> /follower/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.909816608] [rooms_bridge]: Creating GZ->ROS Bridge: [follower/wheel_odom (gz.msgs.Odometry) -> /follower/wheel_odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.910145971] [rooms_bridge]: Creating GZ->ROS Bridge: [follower/scan (gz.msgs.LaserScan) -> /follower/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.910490983] [rooms_bridge]: Creating GZ->ROS Bridge: [follower/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-6] [INFO] [1797105143.912580811] [rooms_bridge]: Creating GZ->ROS Bridge: [follower/joint_states (gz.msgs.Model) -> /follower/joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="follower"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:/tmp/p3at_rooms_sim/follower.sdf:L36]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="leader"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:/tmp/p3at_rooms_sim/leader.sdf:L36]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] libEGL warning: pci id for fd 96: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 97: 10de:28a1, driver (null)
+[gazebo-1] pci id for fd 98: 10de:28a1, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 96: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 97: 10de:28a1, driver (null)
+[gazebo-1] pci id for fd 98: 10de:28a1, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 96: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] libEGL warning: pci id for fd 64: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 65: 10de:28a1, driver (null)
+[gazebo-1] pci id for fd 66: 10de:28a1, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 64: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] pci id for fd 65: 10de:28a1, driver (null)
+[gazebo-1] pci id for fd 66: 10de:28a1, driver (null)
+[gazebo-1] libEGL warning: egl: failed to create dri2 screen
+[gazebo-1] libEGL warning: pci id for fd 64: 10de:28a1, driver (null)
+[gazebo-1] 
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="leader"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:<data-string>:L106]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="follower"]/link[@name="base_link"]/sensor[@name="lidar"]/gz_frame_id:<data-string>:L106]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[episode_manager-7] [INFO] [1797105149.220293490] [episode_manager]: logs em /home/gabriel/biblioteca_ws/logs/rooms/run_20261212_155223
+[parameter_bridge-6] [INFO] [1797105149.220883678] [rooms_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[episode_manager-7] [INFO] [1797105151.454326395] [episode_manager]: episódio 1: seed=514170914 salas=5 fase=1 força=0.00 vão=3.00 porta=2.00 obstáculos=0
+[INFO] [gazebo-1]: process has finished cleanly [pid 21036]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system
+[INFO] [episode_manager-7]: sending signal 'SIGINT' to process[episode_manager-7]
+[INFO] [parameter_bridge-6]: sending signal 'SIGINT' to process[parameter_bridge-6]
+[INFO] [static_transform_publisher-5]: sending signal 'SIGINT' to process[static_transform_publisher-5]
+[INFO] [static_transform_publisher-3]: sending signal 'SIGINT' to process[static_transform_publisher-3]
+[parameter_bridge-6] [INFO] [1797105158.926872189] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-5] [INFO] [1797105158.927479149] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-3] [INFO] [1797105158.928391828] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-3]: process has finished cleanly [pid 21038]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 21041]
+[INFO] [parameter_bridge-6]: process has finished cleanly [pid 21042]
+[INFO] [episode_manager-7]: process has finished cleanly [pid 21043]

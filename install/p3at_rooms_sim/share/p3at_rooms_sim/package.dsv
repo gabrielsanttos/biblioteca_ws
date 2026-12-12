@@ -1,0 +1,9 @@
+source;share/p3at_rooms_sim/hook/pythonpath.ps1
+source;share/p3at_rooms_sim/hook/pythonpath.dsv
+source;share/p3at_rooms_sim/hook/pythonpath.sh
+source;share/p3at_rooms_sim/hook/ament_prefix_path.ps1
+source;share/p3at_rooms_sim/hook/ament_prefix_path.dsv
+source;share/p3at_rooms_sim/hook/ament_prefix_path.sh
+source;../../build/p3at_rooms_sim/share/p3at_rooms_sim/hook/pythonpath_develop.ps1
+source;../../build/p3at_rooms_sim/share/p3at_rooms_sim/hook/pythonpath_develop.dsv
+source;../../build/p3at_rooms_sim/share/p3at_rooms_sim/hook/pythonpath_develop.sh

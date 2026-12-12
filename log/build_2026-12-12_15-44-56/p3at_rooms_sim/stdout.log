@@ -1,0 +1,33 @@
+running develop
+running egg_info
+creating p3at_rooms_sim.egg-info
+writing p3at_rooms_sim.egg-info/PKG-INFO
+writing dependency_links to p3at_rooms_sim.egg-info/dependency_links.txt
+writing entry points to p3at_rooms_sim.egg-info/entry_points.txt
+writing requirements to p3at_rooms_sim.egg-info/requires.txt
+writing top-level names to p3at_rooms_sim.egg-info/top_level.txt
+writing manifest file 'p3at_rooms_sim.egg-info/SOURCES.txt'
+reading manifest file 'p3at_rooms_sim.egg-info/SOURCES.txt'
+writing manifest file 'p3at_rooms_sim.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/lib/python3.12/site-packages/p3at-rooms-sim.egg-link (link to .)
+Installing episode_manager script to /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/lib/p3at_rooms_sim
+Installing follower_pd script to /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/lib/p3at_rooms_sim
+Installing p3at_sdf script to /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/lib/p3at_rooms_sim
+Installing preview_rooms script to /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/lib/p3at_rooms_sim
+Installing send_cmd script to /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/lib/p3at_rooms_sim
+Installing teleop script to /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/lib/p3at_rooms_sim
+
+Installed /home/gabriel/biblioteca_ws/build/p3at_rooms_sim
+running symlink_data
+creating /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/ament_index
+creating /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/ament_index/resource_index
+creating /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/ament_index/resource_index/packages
+symbolically linking /home/gabriel/biblioteca_ws/build/p3at_rooms_sim/resource/p3at_rooms_sim -> /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/ament_index/resource_index/packages
+symbolically linking /home/gabriel/biblioteca_ws/build/p3at_rooms_sim/package.xml -> /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/p3at_rooms_sim
+creating /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/p3at_rooms_sim/launch
+symbolically linking /home/gabriel/biblioteca_ws/build/p3at_rooms_sim/launch/rooms_sim.launch.py -> /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/p3at_rooms_sim/launch
+creating /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/p3at_rooms_sim/worlds
+symbolically linking /home/gabriel/biblioteca_ws/build/p3at_rooms_sim/worlds/rooms_world.sdf -> /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/p3at_rooms_sim/worlds
+creating /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/p3at_rooms_sim/config
+symbolically linking /home/gabriel/biblioteca_ws/build/p3at_rooms_sim/config/rooms.yaml -> /home/gabriel/biblioteca_ws/install/p3at_rooms_sim/share/p3at_rooms_sim/config
