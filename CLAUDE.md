@@ -78,7 +78,7 @@ Por episódio (`logs/rooms/<run>_<data>/episodes.csv`): `success`, `collision`, 
 
 ## 6. Próximos passos
 
-- [ ] Rodar `scripts/sim_rooms.sh` nesta máquina e conferir: spawn, troca de salas a cada reset, LiDAR (21 feixes), `/odom` contra a pose do Gazebo
+- [x] Rodar `scripts/sim_rooms.sh` nesta máquina e conferir: spawn, troca de salas a cada reset, LiDAR (21 feixes), `/odom` contra a pose do Gazebo
 - [ ] Calibrar o skid-steer: comandar ω = 1 rad/s e medir a guinada real em `/leader/odom`; ajustar `skid_track_factor` (padrão 1,5) e o atrito lateral (`mu2` = 0,6) em `robot_sdf.py`
 - [ ] Nó do agente do artigo: montar a observação de 36 dimensões (Eq. 1) a partir de `/leader/odom`, `/follower/odom`, `/leader/scan` e `/leader/goal`, empilhar 3 quadros, escolher 1 de 40 ações a cada 0,2 s (`actions.py`) e publicar em `/leader/cmd_vel`
 - [ ] Para treinar no Gazebo: wrapper Gymnasium que chama `/rooms/reset` e lê `/rooms/episode_status`; várias instâncias com `GZ_PARTITION`/`ROS_DOMAIN_ID` diferentes (o artigo usava 12 ambientes paralelos)
@@ -88,13 +88,15 @@ Por episódio (`logs/rooms/<run>_<data>/episodes.csv`): `success`, `collision`, 
 
 - Pacote `p3at_rooms_sim` criado com gerador, SDF do P3AT, mundo, launch, `episode_manager`, teleop, `send_cmd`, `follower_pd`, `preview_rooms` e `scripts/sim_rooms.sh`.
 - **Testado sem simulador:** 19 testes (`test/`), que cobrem determinismo por seed, geometria fixa da Fase 1, limites da Fase 3, encadeamento, passagem livre (60 seeds × 3 fases, além de 20 seeds com 8 obstáculos/sala), JSON, SDF, métricas de sucesso/colisão e as 40 ações.
-- **Ainda não rodado no Gazebo:** o ambiente em que foi escrito não tinha ROS/Gazebo. Primeira execução real pendente (§6).
+- **Validado no Gazebo (2026-12-12):** a usuária rodou o `scripts/sim_rooms.sh` na máquina dela e tudo funcionou (simulação, dois P3AT, geração das salas e comandos pelo terminal).
+- **Próximo passo:** calibrar o skid-steer (comandar ω = 1 rad/s e medir a guinada em `/leader/odom`) e criar o nó do agente do artigo (§6).
 
 ## 8. Log de sessões
 
 | Data | O que foi feito | Próximos passos |
 |---|---|---|
 | 2026-12-12 | Criação do pacote a partir da Fig. 2 e da Tabela 2 do artigo e das convenções do PIBIC (Jazzy, Harmonic, `/{agente}/odom` em `map`, script com opções `CHAVE=valor`). Fuel conferido (P3AT só em formato antigo) → SDF próprio | Primeira execução; calibrar skid-steer; nó do agente |
+| 2026-12-12 | Primeira execução na máquina da usuária: simulação completa funcionando | Calibrar skid-steer; nó do agente do artigo |
 
 ## 9. Como rodar
 
